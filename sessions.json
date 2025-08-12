@@ -1,0 +1,266 @@
+{
+  "fdzfaifrvf8": {
+    "userId": "did:privy:cme4sy9mb019nif0b0mnqyaf2",
+    "walletAddress": "2Sq6jKHGXnbsLb8LW2iVwCKrsFvVuyHdkAwXWGqcGBzC"
+  },
+  "ugxrlvy2d2": {
+    "userId": "did:privy:cme4szhkj0134l10b6fyhjjb0",
+    "walletAddress": "CDRr2R5JWFNgb7Bmiq1EVs3NKRN5GVvvV5iznz97SRBt"
+  },
+  "a8y44lp71uh": {
+    "userId": "did:privy:cme4t01il01t2jx0b75t1vm8s",
+    "walletAddress": "3PLneosEVtKnMc7RKKg9uH9RTCY6KFeWzkq7kuA12mSD"
+  },
+  "qfkf5cwr8om": {
+    "userId": "did:privy:cme4t505500ytl40asau2su17",
+    "walletAddress": "HKa2ezVYuJPzrw4Defx2kX9axdpJYfGaMkjgiZjkV4P5",
+    "balance": 353.63391856789104,
+    "username": "Adra",
+    "xp": 224949,
+    "level": 72,
+    "inventory": {
+      "common": {
+        "Dust Speck": 1,
+        "Rust Nail": 1,
+        "Bent Pin": 1,
+        "Old Rope": 1,
+        "Faded Leaf": 1,
+        "Iron Ore": 30,
+        "Bronze Token": 48,
+        "Copper Coin": 37,
+        "yellow-cube": 1,
+        "green-cloud": 1,
+        "yellow-leaf": 1,
+        "yellow-rock": 1,
+        "yellow-fish": 1,
+        "blue-toilet-paper": 1
+      },
+      "uncommon": {
+        "Sun Pebble": 1,
+        "Sol Shard": 1,
+        "Mint Leaf": 1,
+        "Crystal Shard": 61,
+        "Magic Scroll": 66,
+        "Silver Coin": 61,
+        "blue-chip": 1,
+        "yellow-star": 1,
+        "green-key": 2,
+        "yellow-chip": 1,
+        "yellow-key": 1,
+        "red-magnet": 1,
+        "green-bolt": 1
+      },
+      "rare": {
+        "Sol Crown": 1,
+        "Moon Crown": 1,
+        "Ruby Gem": 100,
+        "Gold Coin": 90,
+        "Lightning Bolt": 104,
+        "green-cookie": 2,
+        "red-controller": 2,
+        "yellow-sword": 1,
+        "blue-sword": 2,
+        "pink-sword": 2,
+        "red-pill": 1,
+        "yellow-cookie": 1,
+        "blue-pill": 1,
+        "red-sword": 1
+      },
+      "epic": {
+        "Sol Flame": 1,
+        "Fire Sword": 193,
+        "Dragon Scale": 207,
+        "Platinum Bar": 182,
+        "yellow-burger": 6,
+        "red-burger": 5,
+        "yellow-rifle": 6,
+        "pink-burger": 5,
+        "blue-rifle": 5,
+        "red-rifle": 3,
+        "blue-burger": 6,
+        "green-burger": 5,
+        "green-flame": 4,
+        "blue-flame": 3,
+        "yellow-flame": 2,
+        "red-flame": 3,
+        "pink-flame": 4,
+        "pink-rifle": 4,
+        "green-rifle": 2
+      },
+      "legendary": {
+        "Sol Nova": 1,
+        "Diamond Crown": 108,
+        "Phoenix Feather": 104,
+        "Star Fragment": 114,
+        "pink-rocket": 1,
+        "blue-rocket": 8,
+        "pink-dragon": 1,
+        "blue-dragon": 2,
+        "yellow-dragon": 4,
+        "yellow-rocket": 2,
+        "red-rocket": 2,
+        "green-dragon": 1,
+        "red-dragon": 1,
+        "green-rocket": 1
+      },
+      "mythic": {
+        "Sol Eternal": 1,
+        "Void Essence": 31,
+        "Time Crystal": 40,
+        "Cosmic Orb": 27,
+        "yellow-gem": 1,
+        "pink-trophy": 2,
+        "blue-gem": 3,
+        "red-trophy": 3,
+        "green-gem": 1
+      },
+      "divine": {
+        "Sol Genesis": 1,
+        "Infinity Crystal": 15,
+        "God Stone": 10,
+        "Universe Key": 10,
+        "solana-relic": 1,
+        "solana-throne": 1
+      }
+    },
+    "collections": {
+      "common": {},
+      "uncommon": {},
+      "rare": {},
+      "epic": {},
+      "legendary": {},
+      "mythic": {},
+      "divine": {}
+    },
+    "completedCollections": {},
+    "collectionRewards": [
+      {
+        "rarity": "legendary",
+        "reward": {
+          "type": "sol",
+          "value": 0.1
+        },
+        "completedAt": "2025-08-11T19:34:21.938Z",
+        "claimed": true,
+        "claimedAt": "2025-08-11T19:34:30.985Z"
+      },
+      {
+        "rarity": "epic",
+        "reward": {
+          "type": "sol",
+          "value": 0.05
+        },
+        "completedAt": "2025-08-11T19:34:58.838Z",
+        "claimed": true,
+        "claimedAt": "2025-08-11T19:35:15.703Z"
+      },
+      {
+        "rarity": "epic",
+        "reward": {
+          "type": "sol",
+          "value": 0.05
+        },
+        "completedAt": "2025-08-11T20:29:44.790Z",
+        "claimed": true,
+        "claimedAt": "2025-08-11T20:39:44.639Z"
+      },
+      {
+        "rarity": "legendary",
+        "reward": {
+          "type": "sol",
+          "value": 0.1
+        },
+        "completedAt": "2025-08-11T20:29:48.825Z",
+        "claimed": true,
+        "claimedAt": "2025-08-11T20:37:17.685Z"
+      },
+      {
+        "rarity": "mythic",
+        "reward": {
+          "type": "sol",
+          "value": 0.2
+        },
+        "completedAt": "2025-08-11T20:35:48.466Z",
+        "claimed": true,
+        "claimedAt": "2025-08-11T20:37:07.357Z"
+      },
+      {
+        "rarity": "rare",
+        "reward": {
+          "type": "sol",
+          "value": 0.02
+        },
+        "completedAt": "2025-08-11T21:10:23.269Z"
+      },
+      {
+        "rarity": "legendary",
+        "reward": {
+          "type": "sol",
+          "value": 0.1
+        },
+        "completedAt": "2025-08-12T11:13:17.575Z"
+      },
+      {
+        "rarity": "epic",
+        "reward": {
+          "type": "sol",
+          "value": 0.05
+        },
+        "completedAt": "2025-08-12T11:20:26.784Z"
+      },
+      {
+        "rarity": "divine",
+        "reward": {
+          "type": "sol",
+          "value": 0.5
+        },
+        "completedAt": "2025-08-12T11:25:31.997Z"
+      },
+      {
+        "rarity": "mythic",
+        "reward": {
+          "type": "sol",
+          "value": 0.2
+        },
+        "completedAt": "2025-08-12T11:27:36.692Z"
+      }
+    ]
+  },
+  "3dzuj35i336": {
+    "userId": "did:privy:cme67a9sf00sxjm0ble13wdj2",
+    "walletAddress": "6id94MqNnfVsA6HJH7vtazWpqP1KNg68JaRkjbHsCvNa",
+    "xp": 1,
+    "level": 1,
+    "balance": 10,
+    "inventory": {
+      "common": {
+        "Tiny Rock": 1,
+        "Lost Note": 1
+      },
+      "uncommon": {
+        "Glow Chip": 1
+      }
+    },
+    "collections": {
+      "common": [
+        "Tiny Rock",
+        "Lost Note"
+      ],
+      "uncommon": [
+        "Glow Chip"
+      ],
+      "rare": [],
+      "epic": [],
+      "legendary": [],
+      "mythic": [],
+      "divine": []
+    },
+    "completedCollections": [],
+    "collectionRewards": []
+  },
+  "yocbrwnl35b": {
+    "userId": "did:privy:cme8cmh0e0167kw0cu23dk381",
+    "walletAddress": "jT8KFSeFz9n3qLHPUjwDnY3gKB1vekfFsopP11ydMBf",
+    "balance": 0
+  }
+}
